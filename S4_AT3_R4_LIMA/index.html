@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Metadados básicos para codificação de caracteres e responsividade -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de Produtos da PixelGear Sports - Artigos Esportivos e eSports.">
+    <title>PixelGear Sports | Catálogo de Artigos Esportivos</title>
+
+    <!-- Importação da fonte Roboto do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Vinculação com a folha de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho semântico da página com título e menu de navegação -->
+    <header>
+        <h1>PixelGear Artigos Esportivos</h1>
+        <p>Equipamentos de alta performance para esportes tradicionais e eSports.</p>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="#categorias">Categorias (Listas)</a></li>
+                <li><a href="#catalogo-tabela">Catálogo Técnico (Tabela)</a></li>
+                <li><a href="#estoque-detalhado">Grade e Estoque (Tabela Encadeada)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main>
+
+        <!-- SEÇÃO 1: LISTAS (Não numerada, Numerada, Definição e Encadeada) -->
+        <section id="categorias">
+            <h2>1. Departamentos e Categorias de Produtos</h2>
+            <p>Abaixo apresentamos a organização completa dos nossos artigos esportivos utilizando diferentes estruturas semânticas de listas.</p>
+
+            <!-- Lista Não Numerada (<ul>) com Listas Encadeadas (subcategorias) -->
+            <article class="bloco-lista">
+                <h3>Departamentos da Loja (Lista Não Numerada e Encadeada)</h3>
+                <ul class="lista-departamentos">
+                    <li>
+                        <strong>Esportes Coletivos e Quadra</strong>
+                        <!-- Sublista encadeada -->
+                        <ul>
+                            <li>Bolas Oficiais (Futebol de Campo, Futsal e Basquete)</li>
+                            <li>Chuteiras e Tênis de Alta Tração</li>
+                            <li>Uniformes e Meiões Térmicos</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Treinamento Funcional e Academia</strong>
+                        <!-- Sublista encadeada -->
+                        <ul>
+                            <li>Halteres, Kettlebells e Anilhas</li>
+                            <li>Colchonetes e Elásticos de Resistência</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Linha eSports &amp; Setup Gamer</strong>
+                        <!-- Sublista encadeada -->
+                        <ul>
+                            <li>Cadeiras Ergonômicas de Competição</li>
+                            <li>Periféricos de Precisão (Teclados Mecânicos e Mouses)</li>
+                        </ul>
+                    </li>
+                </ul>
+            </article>
+
+            <!-- Lista Numerada (<ol>) para ranking dos mais vendidos -->
+            <article class="bloco-lista">
+                <h3>Top 4 Artigos Mais Vendidos do Mês (Lista Numerada)</h3>
+                <ol class="lista-ranking">
+                    <li>Bola de Futebol Profissional Pro-Match FIFA Quality</li>
+                    <li>Tênis de Corrida CarbonRunner Ultra Leve</li>
+                    <li>Kit Halteres Sextavados Revestidos (Par 10kg)</li>
+                    <li>Mouse Gamer Precision FPS 8000 DPI</li>
+                </ol>
+            </article>
+
+            <!-- Lista de Definição (<dl>, <dt>, <dd>) para termos técnicos esportivos -->
+            <article class="bloco-lista">
+                <h3>Glossário Técnico de Tecnologias Esportivas (Lista de Definição)</h3>
+                <dl class="lista-definicao">
+                    <dt>Tecido Dry-Fit Microperfurado</dt>
+                    <dd>Malha sintética de poliéster que acelera a evaporação do suor, mantendo o corpo seco durante treinos intensos.</dd>
+
+                    <dt>Solado com Placa de Carbono</dt>
+                    <dd>Estrutura rígida inserida na entressola de tênis de corrida para aumentar o retorno de energia e propulsão.</dd>
+
+                    <dt>Costura Termosoldada (Sem Costura)</dt>
+                    <dd>Tecnologia aplicada em bolas oficiais que impede a absorção de água e garante trajetória precisa.</dd>
+                </dl>
+            </article>
+        </section>
+
+        <!-- SEÇÃO 2: TABELA PRINCIPAL DE PRODUTOS (Com mesclagem, alinhamento e estilos) -->
+        <section id="catalogo-tabela">
+            <h2>2. Tabela Técnica do Catálogo de Produtos</h2>
+            <p>Confira as especificações técnicas, valores e disponibilidade em estoque.</p>
+
+            <!-- Wrapper para garantir rolagem horizontal em telas menores (responsividade) -->
+            <div class="tabela-responsiva">
+                <!-- Atributos HTML solicitados: width, cellpadding, cellspacing e border -->
+                <table class="tabela-produtos" width="100%" cellpadding="10" cellspacing="0" border="1">
+                    
+                    <!-- Caption para acessibilidade (leitores de tela) -->
+                    <caption>Catálogo Oficial de Artigos Esportivos - Temporada 2026</caption>
+
+                    <!-- Cabeçalho da Tabela (<thead>) -->
+                    <thead>
+                        <tr>
+                            <th width="15%" align="center">Categoria</th>
+                            <th width="15%" align="center">Imagem</th>
+                            <th width="25%" align="left">Nome do Produto</th>
+                            <th width="25%" align="left">Descrição Técnica</th>
+                            <th width="10%" align="right">Preço</th>
+                            <th width="10%" align="center">Status</th>
+                        </tr>
+                    </thead>
+
+                    <!-- Corpo da Tabela (<tbody>) -->
+                    <tbody>
+                        <!-- Linha 1: Uso de rowspan="2" para mesclar a categoria "Calçados e Bolas" -->
+                        <tr>
+                            <td rowspan="2" align="center" valign="middle" class="celula-categoria">
+                                <strong>Esportes de Campo &amp; Corrida</strong>
+                            </td>
+                            <td align="center" valign="middle">
+                                <img src="https://images.tcdn.com.br/img/img_prod/1433778/teclado_gamer_profissional_rgb_anti_ghosting_usb_tgk120_targa_119_1_e0df90551c6dcbfca345579e18656463.jpg" alt="Periférico esportivo eSports" width="80">
+                            </td>
+                            <td align="left" valign="middle"><strong>Teclado Mecânico Speed RGB</strong></td>
+                            <td align="left" valign="top">Switch mecânico Red Line, iluminação RGB e cabo USB trançado para campeonatos de eSports.</td>
+                            <td align="right" valign="middle" class="preco">R$ 279,90</td>
+                            <td align="center" valign="middle" class="disponivel">Em Estoque</td>
+                        </tr>
+
+                        <!-- Linha 2: Continuação do rowspan anterior -->
+                        <tr>
+                            <td align="center" valign="middle">
+                                <img src="https://lojaibyte.vteximg.com.br/arquivos/ids/433319-1200-1200/mouse-goldentec-gamer-orion-preto-6-botoes-01-min.jpg?v=638636402381570000" alt="Mouse esportivo de precisão" width="80">
+                            </td>
+                            <td align="left" valign="middle"><strong>Mouse Gamer Precision FPS</strong></td>
+                            <td align="left" valign="top">Sensor óptico de 8000 DPI, 6 botões programáveis e pegada ergonômica leve.</td>
+                            <td align="right" valign="middle" class="preco">R$ 139,90</td>
+                            <td align="center" valign="middle" class="disponivel">Em Estoque</td>
+                        </tr>
+
+                        <!-- Linha 3: Produto com fundo personalizado via CSS -->
+                        <tr class="linha-destaque">
+                            <td align="center" valign="middle" class="celula-categoria">
+                                <strong>Equipamento Pro</strong>
+                            </td>
+                            <td align="center" valign="middle">
+                                <img src="https://cdn-hardstore.s3-sa-east-1.amazonaws.com/19313/350x263/1.webp" alt="Estação de treinamento eSports Apex Pro" width="80">
+                            </td>
+                            <td align="left" valign="middle"><strong>Estação PC Apex Pro</strong></td>
+                            <td align="left" valign="top">Processador i5 14ª Gen, 16GB RAM DDR5, SSD 1TB NVMe para alta taxa de quadros.</td>
+                            <td align="right" valign="middle" class="preco">R$ 5.299,90</td>
+                            <td align="center" valign="middle" class="poucas-unidades">Últimas 3 un.</td>
+                        </tr>
+
+                        <!-- Linha 4: Mesclagem horizontal com colspan="2" -->
+                        <tr>
+                            <td align="center" valign="middle" class="celula-categoria">
+                                <strong>Acessórios Fitness</strong>
+                            </td>
+                            <td colspan="2" align="center" valign="middle">
+                                <strong>Kit Treinamento Funcional Completo (Corda + Elásticos + Colchonete)</strong>
+                            </td>
+                            <td align="left" valign="top">Conjunto portátil com corda de rolamento rápido, 3 faixas de resistência e colchonete EVA.</td>
+                            <td align="right" valign="middle" class="preco">R$ 189,90</td>
+                            <td align="center" valign="middle" class="esgotado">Esgotado</td>
+                        </tr>
+                    </tbody>
+
+                    <!-- Rodapé da Tabela (<tfoot>) com mesclagem colspan -->
+                    <tfoot>
+                        <tr>
+                            <td colspan="4" align="right"><strong>Total de Itens em Destaque no Catálogo:</strong></td>
+                            <td colspan="2" align="center"><strong>4 Produtos Selecionados</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: TABELA ENCADEADA (Tabela dentro de outra tabela para grades de tamanho) -->
+        <section id="estoque-detalhado">
+            <h2>3. Grade de Tamanhos e Variações (Tabela Encadeada)</h2>
+            <p>Exemplo de tabela encadeada para organizar sub-informações de estoque por cor e tamanho.</p>
+
+            <div class="tabela-responsiva">
+                <table class="tabela-externa" width="100%" cellpadding="10" cellspacing="0" border="1">
+                    <caption>Disponibilidade por Tamanho e Cor - Vestuário Esportivo</caption>
+                    <thead>
+                        <tr>
+                            <th width="35%" align="left">Artigo Esportivo</th>
+                            <th width="65%" align="center">Detalhamento de Grade (Tabela Interna)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td align="left" valign="middle">
+                                <strong>Camisa Térmica Dry-Fit Pro</strong><br>
+                                <small>Composição: 92% Poliéster, 8% Elastano</small>
+                            </td>
+                            <td align="center" valign="middle">
+                                <!-- Tabela Encadeada (aninhada dentro da célula <td>) -->
+                                <table class="tabela-interna" width="100%" cellpadding="6" cellspacing="0" border="1">
+                                    <thead>
+                                        <tr>
+                                            <th>Tamanho</th>
+                                            <th>Cor Preta</th>
+                                            <th>Cor Azul</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td align="center">P</td>
+                                            <td align="center">12 un.</td>
+                                            <td align="center">08 un.</td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center">M</td>
+                                            <td align="center">20 un.</td>
+                                            <td align="center">15 un.</td>
+                                        </tr>
+                                        <tr>
+                                            <td align="center">G</td>
+                                            <td align="center">05 un.</td>
+                                            <td align="center">Esgotado</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <p>PixelGear Artigos Esportivos &copy; 2026 - Desenvolvido para a UC Linguagem de Marcação.</p>
+        <p>Contato: <a href="mailto:lucas.n.santos6@edu.senai.br">lucas.n.santos6@edu.senai.br</a></p>
+    </footer>
+
+</body>
+</html>
