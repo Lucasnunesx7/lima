@@ -3,16 +3,13 @@
    ========================================================================== */
 * {
     box-sizing: border-box;
-    margin: 0;
-    padding: 0;
 }
 
 body {
-    font-family: 'Roboto', Arial, sans-serif;
-    background: radial-gradient(circle at top, #151b28 0%, #0b0e14 65%);
-    background-color: #0b0e14;
-    color: #e2e8f0;
-    line-height: 1.6;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f4f4f4;
 }
 
 .container {
@@ -375,4 +372,95 @@ footer a {
 
 footer a:hover {
     text-decoration: underline;
+}
+
+/* Versão simples */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f4f4f4;
+}
+
+.topo,
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.container,
+.container-header {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.container-header,
+.menu-nav,
+.acoes-formulario {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.container-header {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-nav a,
+footer a {
+    color: white;
+}
+
+.bloco-secao,
+.produto,
+.card-valor,
+fieldset {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.grade-produtos,
+.grade-identidade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.moldura-img img {
+    max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+button {
+    width: auto;
+    border: 0;
+    border-radius: 4px;
+    background: #222;
+    color: white;
+    cursor: pointer;
 }

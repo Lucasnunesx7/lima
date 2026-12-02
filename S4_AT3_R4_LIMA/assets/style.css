@@ -1,0 +1,358 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body.pagina-catalogo {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #004488;
+    color: #e6f2ff;
+    line-height: 1.6;
+}
+
+#cabecalho-principal {
+    background-color: #0055a5;
+    color: #ffffff;
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 4px solid #000000;
+}
+
+#cabecalho-principal h1 {
+    font-size: 1.9rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.destaque-arena {
+    color: #000000;
+    font-size: 3.3rem;
+    font-weight: 800;
+}
+
+#cabecalho-principal p {
+    color: #cce5ff;
+    margin-bottom: 20px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #000000;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.menu a:hover {
+    background-color: #3399ff;
+    color: #000000;
+}
+
+#conteudo-principal {
+    width: 92%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+section {
+    background-color: #001f3f;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #66b2ff;
+    font-size: 1.45rem;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #0077cc;
+}
+
+h3 {
+    color: #99ccff;
+    font-size: 1.15rem;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+section > p {
+    margin-bottom: 16px;
+    color: #cce5ff;
+}
+
+.lista-categorias,
+.lista-ranking {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+.lista-categorias {
+    list-style-type: disc;
+}
+
+.sublista-categorias {
+    margin-left: 25px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    list-style-type: circle;
+    color: #b3d9ff;
+}
+
+.lista-ranking li,
+.lista-categorias li {
+    margin-bottom: 6px;
+}
+
+.glossario-tecnico dt {
+    color: #66b2ff;
+    margin-top: 12px;
+    font-size: 1.05rem;
+}
+
+.glossario-tecnico dd {
+    margin-left: 20px;
+    margin-top: 4px;
+    color: #e6f2ff;
+}
+
+.tabela-responsiva {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #001122;
+}
+
+caption {
+    color: #66b2ff;
+    margin-bottom: 10px;
+    text-align: left;
+    font-size: 1.05rem;
+}
+
+th {
+    background-color: #000000;
+    color: #66b2ff;
+    padding: 12px;
+    border: 1px solid #0077cc;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #0055a5;
+    color: #e6f2ff;
+    vertical-align: middle;
+}
+
+.tabela-produtos tbody tr:nth-child(even) {
+    background-color: #002244;
+}
+
+.tabela-produtos tbody tr:hover {
+    background-color: #003366;
+}
+
+.celula-categoria {
+    background-color: #002b55;
+    color: #99ccff;
+    text-align: center;
+}
+
+.texto-direita {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.texto-centro {
+    text-align: center;
+}
+
+.status-ok {
+    text-align: center;
+    color: #3399ff;
+}
+
+.status-alerta {
+    text-align: center;
+    color: #99ccff;
+}
+
+.status-esgotado {
+    text-align: center;
+    color: #66b2ff;
+    text-decoration: underline;
+}
+
+tfoot td {
+    background-color: #000000;
+    color: #99ccff;
+    text-align: center;
+}
+
+.tabela-fornecedores-filha {
+    background-color: #000000;
+    font-size: 0.9rem;
+}
+
+.tabela-fornecedores-filha th {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 8px;
+}
+
+.tabela-fornecedores-filha td {
+    padding: 8px;
+    border: 1px solid #004488;
+}
+
+.formulario-cadastro {
+    margin-top: 15px;
+}
+
+.grupo-campos {
+    border: 1px solid #0077cc;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #001122;
+}
+
+.grupo-campos legend {
+    color: #66b2ff;
+    font-weight: 700;
+    padding: 0 10px;
+}
+
+.campo-form {
+    margin-bottom: 15px;
+    flex: 1;
+}
+
+.campo-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #cce5ff;
+}
+
+.campo-form input[type="text"],
+.campo-form input[type="email"],
+.campo-form input[type="tel"],
+.campo-form input[type="date"],
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #0077cc;
+    border-radius: 4px;
+    background-color: #000000;
+    color: #e6f2ff;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: #66b2ff;
+}
+
+.linha-dupla {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.grupo-opcoes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+}
+
+.opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.acoes-formulario {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.btn-limpar,
+.btn-enviar {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-limpar {
+    background-color: #000000;
+    color: #99ccff;
+    border: 1px solid #0077cc;
+}
+
+.btn-limpar:hover {
+    background-color: #003366;
+}
+
+.btn-enviar {
+    background-color: #0077cc;
+    color: #000000;
+}
+
+.btn-enviar:hover {
+    background-color: #3399ff;
+}
+
+#rodape-principal {
+    background-color: #000000;
+    color: #66b2ff;
+    text-align: center;
+    padding: 22px;
+    border-top: 4px solid #0077cc;
+}
+
+@media (max-width: 768px) {
+    .destaque-arena {
+        font-size: 2.3rem;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: 1.4rem;
+    }
+
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+}

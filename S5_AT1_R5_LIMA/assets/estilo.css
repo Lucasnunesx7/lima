@@ -1,0 +1,353 @@
+/* Configurações gerais: fundo azul-gelo suave para leveza e leitura confortável */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body.pagina-catalogo {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f7ff;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* Cabeçalho institucional em azul-oceano com destaque preto na palavra Arena */
+#cabecalho-principal {
+    background-color: #1976d2;
+    color: #ffffff;
+    padding: 32px 20px;
+    text-align: center;
+    border-bottom: 3px solid #000000;
+}
+
+#cabecalho-principal h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.destaque-arena {
+    color: #000000;
+    font-size: 2.8rem;
+    font-weight: 800;
+}
+
+#cabecalho-principal p {
+    color: #e3f2fd;
+    margin-bottom: 18px;
+}
+
+/* Menu de navegação simples */
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #0d47a1;
+    padding: 7px 15px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    background-color: #000000;
+    color: #90caf9;
+}
+
+/* Container central com espaçamento equilibrado entre seções */
+#conteudo-principal {
+    width: 90%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: #ffffff;
+    border: 1px solid #bbdefb;
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 28px;
+}
+
+h2 {
+    color: #0d47a1;
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #1976d2;
+}
+
+h3 {
+    color: #1565c0;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+section > p {
+    margin-bottom: 15px;
+}
+
+/* Listas organizadas */
+.lista-categorias,
+.lista-ranking {
+    margin-left: 22px;
+    margin-bottom: 15px;
+}
+
+.sublista-categorias {
+    margin-left: 22px;
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+.lista-categorias li,
+.lista-ranking li {
+    margin-bottom: 5px;
+}
+
+.glossario-tecnico dt {
+    color: #0d47a1;
+    margin-top: 10px;
+}
+
+.glossario-tecnico dd {
+    margin-left: 18px;
+    margin-top: 3px;
+}
+
+/* Tabelas limpas apenas em tons de azul e preto (sem cores extras) */
+.tabela-responsiva {
+    overflow-x: auto;
+    margin-top: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+caption {
+    text-align: left;
+    color: #0d47a1;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+th {
+    background-color: #0d47a1;
+    color: #ffffff;
+    padding: 10px 12px;
+    border: 1px solid #000000;
+    text-align: left;
+    font-size: 0.92rem;
+}
+
+td {
+    padding: 10px 12px;
+    border: 1px solid #90caf9;
+    color: #000000;
+    font-size: 0.92rem;
+    vertical-align: middle;
+}
+
+.tabela-produtos tbody tr:nth-child(even) {
+    background-color: #f5faff;
+}
+
+.tabela-produtos tbody tr:hover {
+    background-color: #e3f2fd;
+}
+
+.celula-categoria,
+.celula-destaque {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    text-align: center;
+}
+
+.texto-direita {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.texto-centro {
+    text-align: center;
+}
+
+/* Status mantidos sob controle dentro da paleta azul e preto */
+.status-disponivel {
+    text-align: center;
+    color: #1565c0;
+    font-weight: bold;
+}
+
+.status-alerta {
+    text-align: center;
+    color: #000000;
+    font-weight: bold;
+}
+
+.status-esgotado {
+    text-align: center;
+    color: #000000;
+    font-style: italic;
+}
+
+tfoot td {
+    background-color: #e3f2fd;
+    text-align: center;
+    color: #000000;
+}
+
+/* Tabela encadeada de fornecedores */
+.tabela-fornecedores-filha th {
+    background-color: #1976d2;
+    padding: 7px 10px;
+    font-size: 0.85rem;
+}
+
+.tabela-fornecedores-filha td {
+    padding: 7px 10px;
+    font-size: 0.85rem;
+}
+
+/* Formulário de cadastro */
+.grupo-campos {
+    border: 1px solid #90caf9;
+    border-radius: 5px;
+    padding: 18px;
+    margin-bottom: 18px;
+    background-color: #f8fbff;
+}
+
+.grupo-campos legend {
+    color: #0d47a1;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.campo-form {
+    margin-bottom: 14px;
+    flex: 1;
+}
+
+.campo-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.campo-form input[type="text"],
+.campo-form input[type="email"],
+.campo-form input[type="tel"],
+.campo-form input[type="date"],
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #64b5f6;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: #000000;
+}
+
+.linha-dupla {
+    display: flex;
+    gap: 16px;
+}
+
+.grupo-opcoes {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.acoes-formulario {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.btn-limpar,
+.btn-enviar {
+    padding: 9px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-limpar {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #000000;
+}
+
+.btn-limpar:hover {
+    background-color: #e3f2fd;
+}
+
+.btn-enviar {
+    background-color: #0d47a1;
+    color: #ffffff;
+    border: 1px solid #0d47a1;
+}
+
+.btn-enviar:hover {
+    background-color: #000000;
+    border-color: #000000;
+}
+
+/* Rodapé sobrio em preto e azul */
+#rodape-principal {
+    background-color: #000000;
+    color: #bbdefb;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #1976d2;
+}
+
+/* Responsividade básica para telas menores */
+@media (max-width: 768px) {
+    .destaque-arena {
+        font-size: 2.1rem;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: 1.35rem;
+    }
+
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+}
