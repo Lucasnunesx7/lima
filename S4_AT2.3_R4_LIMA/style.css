@@ -1,0 +1,378 @@
+/* ==========================================================================
+   ESTILOS GERAIS E RESET BÁSICO
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: radial-gradient(circle at top, #151b28 0%, #0b0e14 65%);
+    background-color: #0b0e14;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 30px 20px 60px 20px;
+}
+
+/* ==========================================================================
+   CABEÇALHO E NAVEGAÇÃO
+   ========================================================================== */
+.topo {
+    background-color: #111622;
+    border-bottom: 2px solid #00f0ff;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.container-header {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.marca h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.marca h1 span {
+    color: #00f0ff;
+}
+
+.marca p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.menu-nav {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.menu-nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.menu-nav a:hover {
+    color: #00f0ff;
+}
+
+.menu-nav .destaque-nav {
+    background-color: #00f0ff;
+    color: #0b0e14;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.menu-nav .destaque-nav:hover {
+    background-color: #00ff88;
+    color: #0b0e14;
+}
+
+/* ==========================================================================
+   SEÇÕES E TÍTULOS
+   ========================================================================== */
+.bloco-secao {
+    background-color: #131926;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #ffffff;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    padding-left: 12px;
+    border-left: 4px solid #00f0ff;
+}
+
+/* ==========================================================================
+   CATÁLOGO DE PRODUTOS (CARDS ESTILO E-COMMERCE)
+   ========================================================================== */
+.grade-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.produto {
+    background-color: #1a2234;
+    border: 1px solid #2d3748;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    border-color: #00f0ff;
+    box-shadow: 0 10px 25px rgba(0, 240, 255, 0.15);
+}
+
+.selo-oferta {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #ff0055;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    z-index: 2;
+}
+
+.moldura-img {
+    background-color: #ffffff;
+    padding: 15px;
+    text-align: center;
+}
+
+.moldura-img img {
+    max-width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.conteudo-produto {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.conteudo-produto h3 {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.descricao {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.titulo-specs {
+    color: #00f0ff;
+    font-size: 0.9rem;
+    margin-top: 6px;
+}
+
+.conteudo-produto p {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.caixa-preco {
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #2d3748;
+}
+
+.preco-antigo {
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+
+.preco-atual strong {
+    color: #00ff88;
+    font-size: 1.25rem;
+}
+
+/* ==========================================================================
+   IDENTIDADE CORPORATIVA
+   ========================================================================== */
+.grade-identidade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.card-valor {
+    background-color: #1a2234;
+    padding: 18px;
+    border-radius: 6px;
+    border-left: 3px solid #00ff88;
+}
+
+.card-valor strong {
+    color: #00f0ff;
+}
+
+/* ==========================================================================
+   FORMULÁRIO DE ORÇAMENTO E FIELDSETS
+   ========================================================================== */
+.subtitulo-form {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #334155;
+    background-color: #1a2234;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-family: 'Orbitron', sans-serif;
+    color: #00f0ff;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0 10px;
+}
+
+form p {
+    margin-bottom: 16px;
+}
+
+label {
+    color: #e2e8f0;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    background-color: #0b0e14;
+    border: 1px solid #334155;
+    border-radius: 4px;
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.95rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #00f0ff;
+    box-shadow: 0 0 8px rgba(0, 240, 255, 0.3);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #00f0ff;
+    margin-right: 8px;
+    margin-top: 8px;
+    transform: scale(1.15);
+}
+
+input[type="file"] {
+    margin-top: 8px;
+    color: #94a3b8;
+}
+
+/* Botões do Formulário */
+.acoes-formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform 0.15s, background-color 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.btn-orcamento {
+    background-color: #00ff88;
+    color: #0b0e14;
+}
+
+.btn-orcamento:hover {
+    background-color: #00f0ff;
+}
+
+.btn-arquivo {
+    background-color: #1e293b;
+    color: #00f0ff;
+    border: 1px solid #00f0ff;
+}
+
+.btn-arquivo:hover {
+    background-color: #00f0ff;
+    color: #0b0e14;
+}
+
+.btn-reset {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+.btn-reset:hover {
+    background-color: #475569;
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+footer {
+    background-color: #080a0f;
+    border-top: 2px solid #1e293b;
+    color: #94a3b8;
+    padding: 25px 20px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: #00f0ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

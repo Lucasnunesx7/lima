@@ -1,45 +1,228 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <!-- Metadados essenciais para codificação, responsividade e SEO -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista de Produtos</title>
+    <meta name="description" content="Loja de PCs gamers e periféricos de alta qualidade.">
+    <title>PixelGear eSports Store | Hardware &amp; Periféricos</title>
+
+    <!-- Importação das fontes Roboto e Orbitron via Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Vinculação com a folha de estilos externa -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-</body>
-</html>
+    <!-- Cabeçalho principal com identidade da loja e navegação rápida -->
+    <header class="topo">
+        <div class="container-header">
+            <div class="marca">
+                <h1>PixelGear <span>eSports Store</span></h1>
+                <p>A sua loja definitiva em alta performance gamer!</p>
+            </div>
+            <nav aria-label="Navegação Principal">
+                <ul class="menu-nav">
+                    <li><a href="#quem-somos">Quem Somos</a></li>
+                    <li><a href="#catalogo">Produtos</a></li>
+                    <li><a href="#identidade">Identidade</a></li>
+                    <li><a href="#orcamento" class="destaque-nav">Monte seu PC</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-<h1>Minha Primeira tabela</h1>
+    <!-- Conteúdo principal da página -->
+    <main class="container">
 
-<boby>
-    <table border="2">
-        <tr>
-            <th>Produto</th>
-            <th>Preço</th>
-            <th>Quantidade</th>
-            <th>Características</th>
-        </tr>
-        <tr>
-            <td>Teclado Gamer</td>
-            <td>R$ 250,00</td>
-            <td>16</td>
-            <td>RGB, Mecânico</td>
-        </tr>
-        <tbody>
-            <tr>
-                <td>Mouse Gamer </td>
-                <td>R$ 200,00</td>
-                <td>12</td>
-                <td>RedDragon, 16000 DPI</td>
-            </tr>
-            <tr>
-                <td>Monitor 160Hz</td>
-                <td>R$ 1.500,00</td>
-                <td>3</td>
-                <td>27", Full HD, IPS</td>
-            </tr>
-        </tbody>
-    </table>
+        <!-- Seção Institucional: Apresentação da loja -->
+        <section id="quem-somos" class="bloco-secao">
+            <h2>Quem Somos</h2>
+            <p>Somos especialistas em montagem de computadores de alta performance, acessórios de precisão e soluções completas para o universo dos eSports.</p>
+        </section>
+
+        <!-- Seção Catálogo: Grade de produtos com especificações técnicas -->
+        <section id="catalogo" class="bloco-secao">
+            <h2>Catálogo de Produtos</h2>
+
+            <div class="grade-produtos">
+                <!-- Produto 1: PC Gamer -->
+                <article class="produto">
+                    <span class="selo-oferta">-14% OFF</span>
+                    <div class="moldura-img">
+                        <img src="https://cdn-hardstore.s3-sa-east-1.amazonaws.com/19313/350x263/1.webp" alt="Gabinete preto com iluminação LED vermelha do PC Gamer Apex Pro" width="300">
+                    </div>
+                    <div class="conteudo-produto">
+                        <h3>PC Gamer Apex Pro</h3>
+                        <p class="descricao">Máquina projetada para rodar seus jogos competitivos com taxa máxima de quadros!</p>
+                        <p class="titulo-specs"><strong>Especificações Técnicas:</strong></p>
+                        <p>Processador: Intel Core i5 14<sup>a</sup> Geração</p>
+                        <p>Memória RAM: 16 GB <sub>DDR5</sub></p>
+                        <p>Armazenamento: SSD NVMe de 1 TB</p>
+                        <div class="caixa-preco">
+                            <p class="preco-antigo">De: <del>R$ 6.199,90</del></p>
+                            <p class="preco-atual">Preço promocional: <strong>R$ 5.299,90 no PIX</strong></p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 2: Teclado Mecânico -->
+                <article class="produto">
+                    <div class="moldura-img">
+                        <img src="https://images.tcdn.com.br/img/img_prod/1433778/teclado_gamer_profissional_rgb_anti_ghosting_usb_tgk120_targa_119_1_e0df90551c6dcbfca345579e18656463.jpg" alt="Teclado Mecânico Speed RGB iluminado com teclas retroiluminadas" width="300">
+                    </div>
+                    <div class="conteudo-produto">
+                        <h3>Teclado Mecânico Speed RGB</h3>
+                        <p class="descricao">Teclado compacto com rápida resposta ao toque e iluminação personalizável.</p>
+                        <p class="titulo-specs"><strong>Especificações Técnicas:</strong></p>
+                        <p>Tipo de Switch: Mecânico <em>Red Line</em></p>
+                        <p>Iluminação: RGB de alta intensidade</p>
+                        <p>Cabo: USB trançado e removível</p>
+                        <div class="caixa-preco">
+                            <p class="preco-atual">Preço: <strong>R$ 279,90</strong></p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Produto 3: Mouse Gamer -->
+                <article class="produto">
+                    <div class="moldura-img">
+                        <img src="https://lojaibyte.vteximg.com.br/arquivos/ids/433319-1200-1200/mouse-goldentec-gamer-orion-preto-6-botoes-01-min.jpg?v=638636402381570000" alt="Mouse Gamer Precision FPS preto ergonômico com 6 botões" width="300">
+                    </div>
+                    <div class="conteudo-produto">
+                        <h3>Mouse Gamer Precision <em>FPS</em></h3>
+                        <p class="descricao">Ergonomia avançada para máxima estabilidade e mira precisa em jogos competitivos.</p>
+                        <p class="titulo-specs"><strong>Especificações Técnicas:</strong></p>
+                        <p>Resolução: Sensor Óptico de 8000 DPI</p>
+                        <p>Atalhos: 6 botões programáveis</p>
+                        <p>Conexão: USB ultra-rápida</p>
+                        <div class="caixa-preco">
+                            <p class="preco-atual">Preço: <strong>R$ 139,90</strong></p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Nossa Identidade: Missão, Visão e Valores -->
+        <section id="identidade" class="bloco-secao">
+            <h2>Nossa Identidade</h2>
+            <div class="grade-identidade">
+                <div class="card-valor">
+                    <p><strong>Missão:</strong> Entregar a melhor experiência em hardware e acessórios com excelência técnica e suporte dedicado.</p>
+                </div>
+                <div class="card-valor">
+                    <p><strong>Visão:</strong> Tornar-se a principal referência em setups gamer no mercado nacional.</p>
+                </div>
+                <div class="card-valor">
+                    <p><strong>Valores:</strong> Foco no cliente, desempenho sem limites e paixão por tecnologia.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Orçamento: Formulário interativo com Fieldsets, Menu, Radio, Checkbox, Textarea e Botões -->
+        <section id="orcamento" class="bloco-secao">
+            <h2>Personalize seu PC Gamer &amp; Solicite Orçamento</h2>
+            <p class="subtitulo-form">Configure as especificações desejadas ou envie suas dúvidas técnicas para nossa equipe.</p>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+                
+                <!-- Fieldset 1: Coleta de dados do usuário -->
+                <fieldset>
+                    <legend>1. Dados do Cliente</legend>
+
+                    <p>
+                        <label for="nome">Nome Completo:*</label><br>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </p>
+
+                    <p>
+                        <label for="email">E-mail de Contato:*</label><br>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                    </p>
+
+                    <p>
+                        <label for="whatsapp">WhatsApp / Telefone:*</label><br>
+                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" required>
+                    </p>
+                </fieldset>
+
+                <!-- Fieldset 2: Personalização do hardware e serviços -->
+                <fieldset>
+                    <legend>2. Configuração do Setup &amp; Preferências</legend>
+
+                    <!-- Menu de seleção (select) -->
+                    <p>
+                        <label for="produto_base">Escolha o Produto Base ou Placa de Vídeo:*</label><br>
+                        <select id="produto_base" name="produto_base" required>
+                            <option value="">-- Selecione uma opção --</option>
+                            <option value="apex_pro">PC Gamer Apex Pro (i5 14ª Gen + 16GB DDR5)</option>
+                            <option value="gpu_rtx4060">Upgrade Placa de Vídeo NVIDIA RTX 4060 Ti 8GB</option>
+                            <option value="gpu_rtx4090">Upgrade Placa de Vídeo NVIDIA RTX 4090 24GB</option>
+                            <option value="kit_perifericos">Combo Teclado Speed RGB + Mouse Precision FPS</option>
+                        </select>
+                    </p>
+
+                    <!-- Opções de escolha única (radio) -->
+                    <p>
+                        <strong>Objetivo Principal da Máquina:*</strong><br>
+                        <input type="radio" id="jogos" name="objetivo" value="jogos" checked>
+                        <label for="jogos">Jogos Competitivos / eSports</label><br>
+
+                        <input type="radio" id="streaming" name="objetivo" value="streaming">
+                        <label for="streaming">Live Stream &amp; Criação de Conteúdo</label><br>
+
+                        <input type="radio" id="trabalho" name="objetivo" value="trabalho">
+                        <label for="trabalho">Renderização 3D / Edição Pesada</label>
+                    </p>
+
+                    <!-- Opções de múltipla escolha (checkbox) -->
+                    <p>
+                        <strong>Serviços e Adicionais Desejados:</strong><br>
+                        <input type="checkbox" id="rgb" name="adicionais[]" value="rgb_extra">
+                        <label for="rgb">Kit Fans &amp; Fitas LED RGB Sincronizadas</label><br>
+
+                        <input type="checkbox" id="overclock" name="adicionais[]" value="overclock">
+                        <label for="overclock">Otimização de BIOS &amp; Perfil XMP/Overclock</label><br>
+
+                        <input type="checkbox" id="garantia" name="adicionais[]" value="garantia_3anos">
+                        <label for="garantia">Garantia Estendida de 3 Anos PixelGear Care</label>
+                    </p>
+
+                    <!-- Campo de texto longo (textarea) -->
+                    <p>
+                        <label for="observacoes">Personalização Extra ou Dúvidas sobre Serviços/Produtos:</label><br>
+                        <textarea id="observacoes" name="observacoes" rows="4" cols="50" placeholder="Descreva jogos específicos, preferência de cor do gabinete ou dúvidas técnicas..."></textarea>
+                    </p>
+
+                    <!-- Envio de arquivo de referência -->
+                    <p>
+                        <label for="arquivo_setup">Anexar Print ou Foto de Referência do Setup:</label><br>
+                        <input type="file" id="arquivo_setup" name="arquivo_setup" accept="image/*,.pdf">
+                    </p>
+                </fieldset>
+
+                <!-- Botões de ação exigidos -->
+                <div class="acoes-formulario">
+                    <button type="submit" class="btn-orcamento">Solicitar Orçamento</button>
+                    <button type="button" class="btn-arquivo" onclick="document.getElementById('arquivo_setup').click()">Anexar / Enviar Arquivo</button>
+                    <button type="reset" class="btn-reset">Limpar Campos</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <p><i>"Taxa de quadros alta, latência baixa e desempenho máximo."</i> — <small>PixelGear Team 2026</small></p>
+        <p>Contato: <a href="mailto:lucas.n.santos6@edu.senai.br">lucas.n.santos6@edu.senai.br</a></p>
+        <p>PixelGear eSports Store &copy; 2026 - Todos os direitos reservados.</p>
+    </footer>
+
 </body>
 </html>
